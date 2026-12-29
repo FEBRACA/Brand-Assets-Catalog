@@ -11,7 +11,7 @@ The repository is public so that whoever needs the brand uses the right version,
 Three things, in order:
 
 1. Read the [LICENSE](LICENSE) and confirm that your use is covered by it.
-2. Consult the [Visual Identity Manual](manual/Manual_Da_Marca.pdf) — it is the complete reference and takes precedence over this summary.
+2. Consult the [Visual Identity Manual](Manual/ManualDeMarca-Simples.pdf) — it is the complete reference and takes precedence over this summary.
 3. Download the original file. Do not recreate the brand, do not crop it from a screenshot and do not extract it from other material.
    If your use is not covered by the license, write to **[contato@febraca.org.br]** before publishing.
 
